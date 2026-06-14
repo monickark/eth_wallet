@@ -1,0 +1,39 @@
+body {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 20px;
+}
+
+h3 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+button {
+    margin-bottom: 15px;
+}
+
+.form-group {
+    margin-top: 20px;
+}
+
+input.form-control {
+    background-color: #2a2a2a;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+input.form-control:focus {
+    background-color: #2a2a2a;
+    color: #fff;
+    border: 1px solid #007bff;
+}
+
+.alert {
+    margin-top: 10px;
+}
+
+.conn-address {
+    margin: 15px 0;
+}
